@@ -1,0 +1,34 @@
+body{
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+    display: flex;
+    list-style-type: none;
+    gap: 100px;
+}
+
+nav a{
+    display: flex;
+    color: black;
+}
+
+nav ul{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    list-style-type: none;
+    gap: 50px;  
+    margin-top: 70px;
+}
+
+nav h1{
+    color: rgb(223, 148, 9); 
+}
+
+.menu, img{
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+}
